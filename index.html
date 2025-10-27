@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exam Results Dashboard</title>
+    <link rel="stylesheet" href="./exam.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="header">
+        <div class="icon-text">
+          <span class="material-symbols-outlined"> menu </span>
+          <h1>Academic Results</h1>
+        </div>
+        <div class="icon-text">
+          <span class="material-symbols-outlined"> search </span>
+          <h3>AS</h3>
+        </div>
+      </div>
+      <div class="summary-cards">
+        <div class="card">
+          <h4>TERM GPA</h4>
+          <h1 class="green-card">3.85 / 4.0</h1>
+        </div>
+        <div class="card">
+          <h4>AVERAGE SCORE</h4>
+          <h1 class="blue">92.1%</h1>
+        </div>
+        <div class="card">
+          <h4>PASS RATE (30D)</h4>
+          <h1 class="green-card">95%</h1>
+        </div>
+      </div>
+      <div class="customer-snapshot-card">
+        <div class="snapshot-title">
+          <h3>ACADEMIC STANDING</h3>
+        </div>
+        <div class="snapshot-details">
+          <p>Status: <strong>Dean's List (Achieved)</strong></p>
+          <p>Cumulative GPA: <strong>3.79 / 4.0</strong></p>
+        </div>
+      </div>
+      <div class="main-content">
+        <div class="main-content-title">
+          <h2>Fall Semester Subjects</h2>
+        </div>
+        <div class="order-table">
+          <div class="list-header">
+            <div class="cell"><h4>SUBJECT</h4></div>
+            <div class="cell"><h4>CREDIT/UNITS</h4></div>
+            <div class="cell"><h4>SCORE</h4></div>
+            <div class="cell"><h4>GRADE</h4></div>
+            <div class="cell"><h4>STATUS</h4></div>
+          </div>
+          <div class="data-row">
+            <div class="cell">
+              <strong>**Advanced Algorithms**</strong>
+            </div>
+            <div class="cell">
+              <p>4.0</p>
+            </div>
+            <div class="cell">
+              <p>98.5%</p>
+            </div>
+            <div class="cell">
+              <div class="green"><p>A+</p></div>
+            </div>
+            <div class="cell">
+              <p class="green-card">Pass</p>
+            </div>
+          </div>
+          <div class="data-row">
+            <div class="cell">
+              <strong>Quantum Mechanics 1</strong>
+            </div>
+            <div class="cell">
+              <p>3.0</p>
+            </div>
+            <div class="cell">
+              <p>85.2%</p>
+            </div>
+            <div class="cell">
+              <div class="blue-card"><p>B</p></div>
+            </div>
+            <div class="cell">
+              <p class="blue">Pass</p>
+            </div>
+          </div>
+          <div class="data-row">
+            <div class="cell">
+              <strong>Classical Literature</strong>
+            </div>
+            <div class="cell">
+              <p>3.0</p>
+            </div>
+            <div class="cell">
+              <p>72.9%</p>
+            </div>
+            <div class="cell">
+              <div class="orange"><p>C</p></div>
+            </div>
+            <div class="cell">
+              <p class="orange-card">Pass</p>
+            </div>
+          </div>
+          <div class="data-row">
+            <div class="cell">
+              <strong>Intro to Data Science</strong>
+            </div>
+            <div class="cell">
+              <p>4.0</p>
+            </div>
+            <div class="cell">
+              <p>68.0%</p>
+            </div>
+            <div class="cell">
+              <div class="red"><p>D</p></div>
+            </div>
+            <div class="cell">
+              <p class="red-card">Fail</p>
+            </div>
+          </div>
+          <div class="data-row">
+            <div class="cell">
+              <strong>Applied Thermodynamics</strong>
+            </div>
+            <div class="cell">
+              <p>3.0</p>
+            </div>
+            <div class="cell">
+              <p>91.1%</p>
+            </div>
+            <div class="cell">
+              <div class="green"><p>A</p></div>
+            </div>
+            <div class="cell">
+              <p class="green-card">Pass</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="customer-info-card">
+        <div class="info-title">
+          <h3>Algorithms Breakdown</h3>
+        </div>
+        <div class="info-card-details">
+          <div class="info-item">
+            <p>FINAL EXAM SCORE (50%)</p>
+            <strong>99 / 100</strong>
+            <div class="progress-container"></div>
+          </div>
+          <div class="info-item">
+            <p>MIDTERM SCORE (30%)</p>
+            <strong>98 / 100</strong>
+            <div class="progress-container"></div>
+          </div>
+          <div class="info-item">
+            <p>ASSIGNMENTS & PROJECTS (20%)</p>
+            <strong>98 / 100</strong>
+            <div class="progress-container"></div>
+          </div>
+        </div>
+      </div>
+      <div class="customer-info-card">
+        <div class="info-title">
+          <h3>Term Analysis</h3>
+        </div>
+        <div class="info-card-details">
+          <div class="info-item">
+            <p>TOTAL CREDITS ATTEMPTED</p>
+            <strong>17.0 Units</strong>
+          </div>
+          <div class="info-item">
+            <p>BEST PERFORMANCE SUBJECT</p>
+            <strong>Advanced Algorithms (A+)</strong>
+          </div>
+          <div class="info-item">
+            <p>LOWEST GRADE SUBJECT</p>
+            <strong class="red-card">Intro to Data Science (D)</strong>
+          </div>
+        </div>
+      </div>
+      <div class="customer-info-card">
+        <div class="info-title">
+          <h3>Focus Area</h3>
+        </div>
+        <div class="info-card-details">
+          <div class="info-item">
+            <p>RECOMMENDED ACTION</p>
+            <strong
+              >Retake Supplemental Exam for Data Science (Due 1/15)</strong
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
